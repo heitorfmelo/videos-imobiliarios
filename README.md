@@ -23,6 +23,8 @@ Foram **8 versões revisadas com o cliente** até a aprovação. Cada correção
 
 ## 📸 Telas
 
+<div align="center"><img src="docs/telas/predio.gif" alt="Trecho real: o prédio monta andar por andar sobre a filmagem do drone" width="360"></div>
+
 <img src="docs/telas/predio_no_drone.jpg" alt="Terreno contornado, prédio montando andar por andar e prédio pronto sobre a filmagem do drone" width="100%">
 
 <img src="docs/telas/maquete_e_planta.jpg" alt="Maquete 3D, câmera entrando na torre e planta do apartamento com os cômodos nomeados" width="100%">
