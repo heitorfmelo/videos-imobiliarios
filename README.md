@@ -104,11 +104,11 @@ Serve também para loteamentos, construtoras acompanhando obra, hotéis e evento
 
 Corretores, imobiliárias, construtoras e loteamentos: me mande o book e as tomadas do drone.
 
-<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20os%20v%C3%ADdeos%20imobili%C3%A1rios%20no%20GitHub%20e%20quero%20saber%20mais."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
 
-**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20os%20v%C3%ADdeos%20imobili%C3%A1rios%20no%20GitHub%20e%20quero%20saber%20mais.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
+**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
 
 <sub>© Nexora Team · Heitor Freitas Melo · Todos os direitos reservados. Repositório vitrine: o código-fonte não é público.</sub>
 
