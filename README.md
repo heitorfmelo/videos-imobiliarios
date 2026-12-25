@@ -23,15 +23,17 @@ Foram **8 versões revisadas com o cliente** até a aprovação. Cada correção
 
 ## 📸 Telas
 
+<img src="docs/telas/letreiros_e_renders.jpg" alt="Letreiro preso à rodovia filmada e imagens do book com profundidade" width="100%">
+
+<img src="docs/telas/mapa_por_categoria.jpg" alt="Mapa do entorno por categoria, com nome e tempo de cada ponto" width="100%">
+
+Quando ajuda a vender, entram também o prédio no terreno filmado e a planta do apartamento:
+
 <div align="center"><img src="docs/telas/predio.gif" alt="Trecho real: o prédio monta andar por andar sobre a filmagem do drone" width="360"></div>
 
 <img src="docs/telas/predio_no_drone.jpg" alt="Terreno contornado, prédio montando andar por andar e prédio pronto sobre a filmagem do drone" width="100%">
 
 <img src="docs/telas/maquete_e_planta.jpg" alt="Maquete 3D, câmera entrando na torre e planta do apartamento com os cômodos nomeados" width="100%">
-
-<img src="docs/telas/mapa_por_categoria.jpg" alt="Mapa do entorno por categoria, com nome e tempo de cada ponto" width="100%">
-
-<img src="docs/telas/letreiros_e_renders.jpg" alt="Letreiro preso à rodovia filmada e imagens do book com profundidade" width="100%">
 
 <sub>Quadros reais do vídeo entregue. Maquete, planta e mapa são ilustrativos, como avisado no próprio vídeo.</sub>
 

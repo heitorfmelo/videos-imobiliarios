@@ -42,8 +42,8 @@
 <g class="a10"><polygon points="-95,-152 0,-187 95,-152 0,-117" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-152 0,-117 0,-102 -95,-137" fill="#7d8bd6"/><polygon points="0,-117 95,-152 95,-137 0,-102" fill="#5563b0"/></g>
 <g class="a11"><polygon points="-95,-167 0,-202 95,-167 0,-132" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-167 0,-132 0,-117 -95,-152" fill="#7d8bd6"/><polygon points="0,-132 95,-167 95,-152 0,-117" fill="#5563b0"/></g>
 <line x1="0" y1="-206" x2="0" y2="-218" stroke="#fff" stroke-opacity=".7"/>
-<text x="0" y="-226" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#fff" letter-spacing="2">PRÉDIO 3D · ANDAR POR ANDAR</text>
-<text x="208" y="-6" class="sans" font-size="13" fill="#ffb27a">lote rastreado</text></g>
+<text x="0" y="-226" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#fff" letter-spacing="2">LANÇAMENTO IMOBILIÁRIO</text>
+</g>
 <rect class="scan" x="0" y="0" width="1200" height="2" fill="#00e5ff" opacity=".18"/>
 <g transform="translate(60,0)">
 <rect x="0" y="66" width="208" height="30" rx="15" fill="#00e5ff" fill-opacity=".07" stroke="#00e5ff" stroke-opacity=".4"/>
@@ -52,7 +52,7 @@
 <text x="0" y="146" class="mono" font-size="16" fill="#9aa3c7" letter-spacing="3">NEXORA TEAM · EDIÇÃO DE VÍDEO</text>
 <text x="-3" y="214" class="sans" font-size="54" font-weight="800" fill="url(#t)" letter-spacing="1">VÍDEOS IMOBILIÁRIOS</text>
 <text x="0" y="258" class="sans" font-size="21" fill="#e8ecff">Do book e do drone ao anúncio pronto para vender.</text>
-<text x="0" y="300" class="mono" font-size="15" fill="#9aa3c7">&gt; prédio 3D no drone · maquete → planta · mapa<tspan class="cur" fill="#00e5ff"> ▌</tspan></text>
+<text x="0" y="300" class="mono" font-size="15" fill="#9aa3c7">&gt; letreiros nos locais · fotos com relevo · mapa com pinos<tspan class="cur" fill="#00e5ff"> ▌</tspan></text>
 </g>
 <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="url(#t)" stroke-opacity=".5" stroke-width="2"/>
 </g></svg>
