@@ -1,6 +1,6 @@
 <a href="https://heitorfmelo.github.io"><img src="./assets/banner.svg" alt="Vídeos Imobiliários" width="100%"></a>
 
-# Vídeos imobiliários para corretores, imobiliárias e construtoras
+# Edição de vídeos para corretores, imobiliárias e construtoras
 
 ![Status](https://img.shields.io/badge/Em_uso_em_S%C3%A3o_Paulo-22ff88?style=for-the-badge&labelColor=0a0720)
 
@@ -10,7 +10,9 @@
 
 ## O case
 
-Vídeo vertical de 61 segundos para o lançamento de um residencial na Zona Sul de São Paulo, feito para um corretor. O material de partida foi o book do empreendimento, as tomadas de drone e a gravação da corretora no celular.
+Vídeo vertical de 61 segundos para o lançamento de um residencial na Zona Sul de São Paulo, editado para um corretor. O material de partida foi a gravação da corretora no celular, as tomadas de drone e o book do empreendimento.
+
+As letras em 3D entram em qualquer edição. A planta e o prédio em 3D dependem dos arquivos do projeto (book, plantas e medidas), porque é por eles que dá para entender como a construção vai ficar.
 
 Foram 8 versões revisadas com o cliente até a aprovação. Hoje o vídeo está em uso por uma empresa de São Paulo nos anúncios do lançamento.
 
@@ -22,7 +24,7 @@ Foram 8 versões revisadas com o cliente até a aprovação. Hoje o vídeo está
 
 <img src="docs/telas/mapa_por_categoria.jpg" alt="Mapa do entorno por categoria, com nome e tempo de cada ponto" width="100%">
 
-Quando ajuda a vender, entram também o prédio no terreno filmado e a planta do apartamento:
+Como o cliente mandou os arquivos do projeto, entraram também o prédio e a planta em 3D:
 
 <div align="center"><img src="docs/telas/predio.gif" alt="Trecho do vídeo: o prédio aparece sobre a filmagem do drone" width="360"></div>
 
@@ -64,7 +66,7 @@ Quando ajuda a vender, entram também o prédio no terreno filmado e a planta do
 | Formato | Para quem serve |
 |---|---|
 | Corretor falando, com palavras grandes em volta | Quem grava no celular e quer um anúncio com cara profissional |
-| Prédio no terreno | Lançamento que ainda está no terreno |
+| Prédio no terreno | Lançamento que ainda está no terreno; precisa do book, das plantas e das medidas |
 | Drone com letreiros | Mostrar ruas, estações e comércio perto do imóvel |
 | Lista de dicas | Corretor explicando um assunto, com a prova de cada item na tela |
 | Fotos que viram vídeo | Imóvel pronto com 6 a 10 boas fotos |
@@ -76,15 +78,15 @@ Também serve para loteamentos, acompanhamento de obra, hotéis e eventos.
 
 <div align="center">
 
-### 💬 Quer um vídeo assim para o seu lançamento?
+### Quer editar um vídeo de imóvel?
 
-Me mande o book e as tomadas do drone.
+Me mande a gravação e, se tiver, os arquivos do projeto e as tomadas de drone.
 
-<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20editar%20um%20v%C3%ADdeo%20de%20im%C3%B3vel."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
 
-**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
+**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20dos%20v%C3%ADdeos%20imobili%C3%A1rios)%20e%20quero%20editar%20um%20v%C3%ADdeo%20de%20im%C3%B3vel.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
 
 <sub>© Nexora Team · Heitor Freitas Melo · Todos os direitos reservados. Repositório vitrine: o código-fonte não é público.</sub>
 
